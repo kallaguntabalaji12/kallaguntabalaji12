@@ -21,9 +21,9 @@
 
 Computer Science graduate pursuing a **Post Graduate Diploma in Advanced Computing at C-DAC ACTS, Pune**. I build practical projects in software development, natural language processing, computer vision, and data analytics. I’m focused on clear documentation, reproducible results, and communicating what a project demonstrates honestly.
 
-- 🎓 **B.Tech in Computer Science** — St. Ann’s College of Engineering · CGPA **7.55/10**
+- 🎓 **B.Tech in Computer Science** — St. Ann’s College of Engineering · CGPA **7.49/10**
 - 📚 **PG Diploma in Advanced Computing** — C-DAC ACTS, Pune · Aug 2026–Feb 2027
-- 🎯 Seeking entry-level **Software Engineering** and **Data Science** opportunities
+- 🎯 Seeking entry-level **Software Engineering** and **Software Developer** opportunities
 - 📍 Andhra Pradesh, India · Open to relocation
 
 ## Technical Skills
