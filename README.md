@@ -1,4 +1,8 @@
 <div align="center">
+  <img src="https://raw.githubusercontent.com/kallaguntabalaji12/kallaguntabalaji12/main/assets/profile-avatar.svg" width="180" alt="Kallagunta Balaji profile photo" />
+</div>
+
+<div align="center">
   <img src="https://raw.githubusercontent.com/kallaguntabalaji12/kallaguntabalaji12/main/assets/profile-banner.svg" width="100%" alt="Kallagunta Balaji — Java full-stack software engineering" />
   <h1>Kallagunta Balaji</h1>
   <p><strong>Aspiring Software Engineer | Java · Spring Boot · React.js · MySQL</strong></p>
