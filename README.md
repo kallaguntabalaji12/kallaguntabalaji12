@@ -1,87 +1,81 @@
 <div align="center">
-  <a href="https://github.com/kallaguntabalaji12">
-    <img src="https://images.weserv.nl/?url=avatars.githubusercontent.com%2Fu%2F175921104%3Fv%3D4&fit=cover&mask=circle&w=180&h=180" width="150" height="150" alt="Kallagunta Balaji's GitHub profile photo in a circular crop" />
-  </a>
-  <br />
-  <img src="https://raw.githubusercontent.com/kallaguntabalaji12/kallaguntabalaji12/main/assets/profile-banner.svg" width="100%" alt="Professional green banner: Kallagunta Balaji, Java and software engineering" />
+  <img src="https://raw.githubusercontent.com/kallaguntabalaji12/kallaguntabalaji12/main/assets/profile-banner.svg" width="100%" alt="Kallagunta Balaji — Java full-stack software engineering" />
   <h1>Kallagunta Balaji</h1>
-  <p><strong>Software Engineer | Java · Spring · Spring Boot</strong></p>
-  <p>Advanced Computing student at C-DAC ACTS, Pune · Open to entry-level software engineering roles focused on Java and backend development</p>
+  <p><strong>Aspiring Software Engineer | Java · Spring Boot · React.js · MySQL</strong></p>
+  <p>PG Diploma in Advanced Computing, C-DAC ACTS, Pune · Open to entry-level software engineering roles</p>
   <p>
     <a href="https://www.linkedin.com/in/balajikallagunta4425/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" /></a>
     <a href="mailto:kallaguntabalaji143@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-    <a href="https://instagram.com/balaji_kallagunta_65"><img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
     <a href="https://github.com/kallaguntabalaji12?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Projects-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub projects" /></a>
   </p>
 </div>
 
 ---
 
-## About
+## Profile
 
-Computer Science graduate pursuing a **Post Graduate Diploma in Advanced Computing at C-DAC ACTS, Pune**. I build practical projects in software engineering, Java application development, Spring-based services, and data analytics. I’m focused on clean design, clear documentation, reproducible results, and communicating what a project demonstrates honestly.
-
-- 🎓 **B.Tech in Computer Science** — St. Ann’s College of Engineering and Technology · CGPA **7.49/10**
-- 📚 **PG Diploma in Advanced Computing** — C-DAC ACTS, Pune · Aug 2026–Feb 2027
-- 🎯 Seeking entry-level **Software Engineering** opportunities
-- 📍 Andhra Pradesh, India · Open to relocation
+Computer Science graduate pursuing a **Post Graduate Diploma in Advanced Computing at C-DAC ACTS, Pune**. I’m focused on Java-based software engineering and full-stack development, building practical applications with Spring Boot, React.js, and MySQL. I value clear, maintainable solutions and well-documented projects, and I’m seeking an entry-level software engineering opportunity. Based in Andhra Pradesh, India; open to relocation.
 
 ## Technical Skills
 
-| Area | Skills |
+| Area | Technologies |
 | --- | --- |
-| Programming | Java · Python · MySQL |
-| Java ecosystem | Spring · Spring Boot · REST APIs |
-| Engineering domains | Software Engineering · Backend Development · Data Analytics |
-| Applications & analytics | HTML · CSS · Bootstrap · Power Query · DAX |
-| Tools & databases | Git · Google Colab · VS Code · MS Excel · GitHub |
+| Languages | Java · Python · JavaScript |
+| Backend | Spring · Spring Boot |
+| Frontend | React.js · HTML · CSS · Bootstrap |
+| Database | MySQL |
+| Data analytics | Power BI · Power Query · DAX · Excel |
+| Tools | Git · GitHub · VS Code · Google Colab |
 
-## Selected Projects
+## Featured Project
 
-### Smart Placement Preparation and Assistance Platform *(In progress)*
+### Smart Placement Preparation and Assistance Platform · *In progress*
 A full-stack platform for placement preparation and assistance, currently under development.
 
-**Frontend:** React.js · **Backend:** Java · Spring · Spring Boot · **Database:** MySQL
+**Frontend:** React.js · **Backend:** Java, Spring, Spring Boot · **Database:** MySQL
 
-### [Context-Aware Sentiment Analysis — RoBERTa + BiLSTM](https://github.com/kallaguntabalaji12/Context-Aware-Sentiment-Analysis-Using-RoBERTa-and-BiLSTM)
-NLP project describing a hybrid RoBERTa + BiLSTM approach, with single-text and batch sentiment prediction features. The repository README describes evaluation using accuracy, precision, recall, and F1-score, but does not publish numeric results; I’ll add scores after validating them against a documented test set.
-
-**Python · PyTorch · Hugging Face Transformers · Streamlit**
-
-### [Real-Time Sales Dashboard](https://github.com/kallaguntabalaji12/RealTimeSalesDashboard) · [Open live dashboard](https://kallaguntabalaji12.github.io/RealTimeSalesDashboard)
-Power BI dashboard exploring sales KPIs, product trends, and country-wise performance. The repository reports **10.03M total sales**, **99K quantity**, **1.79M sales YTD**, and **Classic Cars at 39.07% of total sales**.
-
-**Power BI · Excel · Power Query · DAX**
+## Other Projects
 
 ### [FreelanceFinder](https://github.com/kallaguntabalaji12/Freelancefinder)
-Marketplace project for connecting clients and freelancers through job posts, bids, and project workflows. See the repository for implementation and setup details.
+Web marketplace for connecting clients and freelancers through job posts, bids, and project workflows.
 
 **JavaScript · React**
 
+### [Real-Time Sales Dashboard](https://github.com/kallaguntabalaji12/RealTimeSalesDashboard) · [Live dashboard](https://kallaguntabalaji12.github.io/RealTimeSalesDashboard)
+Power BI dashboard exploring sales KPIs, product trends, and country-wise performance.
+
+**Power BI · Excel · Power Query · DAX**
+
+### [Context-Aware Sentiment Analysis — RoBERTa + BiLSTM](https://github.com/kallaguntabalaji12/Context-Aware-Sentiment-Analysis-Using-RoBERTa-and-BiLSTM)
+Text sentiment analysis project combining RoBERTa contextual embeddings with a BiLSTM model, with a Streamlit interface for single and batch predictions.
+
+**Python · PyTorch · Hugging Face Transformers · Streamlit**
+
 ### [Real-Time Object Detection and Tracking](https://www.linkedin.com/feed/update/urn:li:activity:7223492860182978560/)
-Webcam-based detection and multi-object tracking project using YOLOv8 and OpenCV. See the LinkedIn post for project details; a public repository link is not currently available.
+Webcam-based object detection and multi-object tracking project using YOLOv8 and OpenCV.
 
 **Python · YOLOv8 · OpenCV**
+
+## Education
+
+- **Post Graduate Diploma in Advanced Computing** — C-DAC ACTS, Pune · Aug 2026–Feb 2027
+- **B.Tech in Computer Science** — St. Ann’s College of Engineering and Technology · CGPA 7.49/10
 
 ## Certifications
 
 - Full Stack Development (MERN) — SmartBridge Educational Services Pvt. Ltd.
+- Claude Academy — [Certificate verification](https://academy.claude.com/verify/241de4e1e52b96a114b48d2b149d63c0)
 - Short-Term Internship on Artificial Intelligence — APSCHE & AIMER Society
 - Data Science Foundations — Great Learning Academy
 
 ## Current Focus
 
-- Strengthening software engineering fundamentals, algorithms, and databases
-- Developing well-documented Java, Spring, and Spring Boot projects
-- Publishing reproducible project demos, screenshots, and measured results
+- Developing the Smart Placement Preparation and Assistance Platform
+- Strengthening Java, Spring Boot, database, and software engineering fundamentals
+- Documenting projects clearly and sharing working demos
 
 ## Connect
 
 - [LinkedIn](https://www.linkedin.com/in/balajikallagunta4425/)
-- [Instagram](https://instagram.com/balaji_kallagunta_65)
 - [Email](mailto:kallaguntabalaji143@gmail.com)
-- [All repositories](https://github.com/kallaguntabalaji12?tab=repositories)
-
-<div align="center">
-  <sub>Curious learner · Practical problem-solver · Open to opportunities</sub>
-</div>
+- [GitHub repositories](https://github.com/kallaguntabalaji12?tab=repositories)

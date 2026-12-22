@@ -1,38 +1,43 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1600" height="440" viewBox="0 0 1600 440" role="img" aria-labelledby="title desc">
-  <title id="title">Kallagunta Balaji — Software Engineer</title>
-  <desc id="desc">A professional green banner highlighting Java, Spring, Spring Boot, and software engineering.</desc>
+  <title id="title">Kallagunta Balaji — Java Full-Stack Software Engineering</title>
+  <desc id="desc">A professional dark green profile banner highlighting Java, Spring Boot, React.js, MySQL, and a placement preparation platform in progress.</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#06251b"/>
-      <stop offset="0.55" stop-color="#0b2f24"/>
-      <stop offset="1" stop-color="#123a2c"/>
+      <stop offset="0" stop-color="#071b17"/>
+      <stop offset="0.55" stop-color="#0a2b22"/>
+      <stop offset="1" stop-color="#10392d"/>
     </linearGradient>
     <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0" stop-color="#34d399"/>
-      <stop offset="1" stop-color="#22c55e"/>
+      <stop offset="1" stop-color="#86efac"/>
     </linearGradient>
-    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
-      <path d="M40 0H0V40" fill="none" stroke="#94a3b8" stroke-opacity="0.07"/>
+    <pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse">
+      <path d="M44 0H0V44" fill="none" stroke="#d1fae5" stroke-opacity="0.045"/>
     </pattern>
   </defs>
   <rect width="1600" height="440" rx="24" fill="url(#bg)"/>
   <rect width="1600" height="440" rx="24" fill="url(#grid)"/>
-  <circle cx="1480" cy="50" r="250" fill="#10b981" opacity="0.12"/>
-  <circle cx="1350" cy="410" r="230" fill="#4ade80" opacity="0.10"/>
-  <rect x="84" y="72" width="8" height="294" rx="4" fill="url(#accent)"/>
-  <text x="128" y="143" fill="#6ee7b7" font-size="22" font-family="Segoe UI, Arial, sans-serif" letter-spacing="4">SOFTWARE ENGINEERING  •  JAVA DEVELOPMENT</text>
-  <text x="124" y="220" fill="#ffffff" font-size="62" font-family="Segoe UI, Arial, sans-serif" font-weight="700">Kallagunta Balaji</text>
-  <text x="128" y="274" fill="#d1fae5" font-size="25" font-family="Segoe UI, Arial, sans-serif">Building reliable applications and backend services.</text>
-  <text x="128" y="329" fill="#6ee7b7" font-size="21" font-family="Segoe UI, Arial, sans-serif">Java  /  Spring  /  Spring Boot  /  Software Engineering</text>
-  <g transform="translate(1110 118)" font-family="Segoe UI, Arial, sans-serif">
-    <rect width="370" height="218" rx="22" fill="#09291f" fill-opacity="0.84" stroke="#64748b" stroke-opacity="0.4"/>
-    <text x="30" y="49" fill="#e2e8f0" font-size="19" font-weight="700" letter-spacing="2">AREAS OF INTEREST</text>
-    <g font-size="18" fill="#dbeafe">
-      <rect x="28" y="74" width="143" height="42" rx="21" fill="#14532d"/><text x="49" y="101">Java</text>
-      <rect x="184" y="74" width="151" height="42" rx="21" fill="#166534"/><text x="201" y="101">Spring</text>
-      <rect x="28" y="132" width="143" height="42" rx="21" fill="#047857"/><text x="50" y="159">Spring Boot</text>
-      <rect x="184" y="132" width="151" height="42" rx="21" fill="#365314"/><text x="195" y="159">Software Engineering</text>
-    </g>
-    <rect x="30" y="190" width="310" height="3" rx="1.5" fill="url(#accent)"/>
+  <circle cx="1540" cy="28" r="270" fill="#10b981" opacity="0.08"/>
+  <circle cx="990" cy="450" r="230" fill="#34d399" opacity="0.06"/>
+  <rect x="82" y="72" width="6" height="296" rx="3" fill="url(#accent)"/>
+  <text x="122" y="119" fill="#6ee7b7" font-size="20" font-family="Segoe UI, Arial, sans-serif" letter-spacing="3">SOFTWARE ENGINEERING  /  JAVA FULL-STACK</text>
+  <text x="118" y="207" fill="#f0fdf4" font-size="62" font-family="Segoe UI, Arial, sans-serif" font-weight="700">Kallagunta Balaji</text>
+  <text x="122" y="258" fill="#d1fae5" font-size="24" font-family="Segoe UI, Arial, sans-serif">Building practical applications for real-world problems.</text>
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="17" fill="#dcfce7">
+    <rect x="122" y="298" width="110" height="42" rx="21" fill="#14532d"/><text x="154" y="325">Java</text>
+    <rect x="246" y="298" width="166" height="42" rx="21" fill="#166534"/><text x="269" y="325">Spring Boot</text>
+    <rect x="426" y="298" width="145" height="42" rx="21" fill="#047857"/><text x="449" y="325">React.js</text>
+    <rect x="585" y="298" width="130" height="42" rx="21" fill="#365314"/><text x="614" y="325">MySQL</text>
+  </g>
+  <g transform="translate(1050 72)" font-family="Segoe UI, Arial, sans-serif">
+    <rect width="440" height="296" rx="24" fill="#071d18" fill-opacity="0.78" stroke="#6ee7b7" stroke-opacity="0.24"/>
+    <text x="34" y="55" fill="#6ee7b7" font-size="16" font-weight="700" letter-spacing="3">CURRENT PROJECT</text>
+    <text x="34" y="112" fill="#f0fdf4" font-size="25" font-weight="700">Smart Placement</text>
+    <text x="34" y="151" fill="#f0fdf4" font-size="25" font-weight="700">Preparation and</text>
+    <text x="34" y="190" fill="#f0fdf4" font-size="25" font-weight="700">Assistance Platform</text>
+    <rect x="34" y="224" width="132" height="36" rx="18" fill="#14532d"/>
+    <circle cx="53" cy="242" r="5" fill="#6ee7b7"/>
+    <text x="67" y="248" fill="#d1fae5" font-size="14" font-weight="700" letter-spacing="1">IN PROGRESS</text>
+    <rect x="34" y="278" width="372" height="2" rx="1" fill="url(#accent)"/>
   </g>
 </svg>
