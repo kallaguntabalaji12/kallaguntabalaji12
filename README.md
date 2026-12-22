@@ -63,11 +63,11 @@ Webcam-based object detection and multi-object tracking project using YOLOv8 and
 
 ## Certifications
 
-- [Credly verified badge](https://www.credly.com/badges/d6bba4b7-8eae-4832-8bfd-cb07b260ba1b/linked_in_profile)
+- IBM Certificate — [Credly verification](https://www.credly.com/badges/d6bba4b7-8eae-4832-8bfd-cb07b260ba1b/linked_in_profile)
+- IBM Certificate — [Credly verification](https://www.credly.com/badges/ba529c5a-34f5-485a-9f12-c95bc0b8f3f0/linked_in_profile)
 - Full Stack Development (MERN) — SmartBridge Educational Services Pvt. Ltd.
 - Claude Academy — [Certificate verification](https://academy.claude.com/verify/8b49df12d487574dd32bba93ac3f4e91)
 - Claude Academy — [Earlier certificate verification](https://academy.claude.com/verify/241de4e1e52b96a114b48d2b149d63c0)
-- [Credly verified badge](https://www.credly.com/badges/ba529c5a-34f5-485a-9f12-c95bc0b8f3f0/linked_in_profile)
 - Short-Term Internship on Artificial Intelligence — APSCHE & AIMER Society
 - Data Science Foundations — Great Learning Academy
 
