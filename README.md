@@ -21,7 +21,7 @@ Computer Science graduate pursuing a **Post Graduate Diploma in Advanced Computi
 | Area | Technologies |
 | --- | --- |
 | Languages | Java · Python · JavaScript |
-| Backend | Spring · Spring Boot |
+| Backend | Spring · Spring Boot · Node.js · Express.js |
 | Frontend | React.js · HTML · CSS · Bootstrap |
 | Database | MySQL |
 | Data analytics | Power BI · Power Query · DAX · Excel |
