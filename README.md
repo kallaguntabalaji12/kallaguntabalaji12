@@ -64,7 +64,8 @@ Webcam-based object detection and multi-object tracking project using YOLOv8 and
 ## Certifications
 
 - Full Stack Development (MERN) — SmartBridge Educational Services Pvt. Ltd.
-- Claude Academy — [Certificate verification](https://academy.claude.com/verify/241de4e1e52b96a114b48d2b149d63c0)
+- Claude Academy — [Certificate verification](https://academy.claude.com/verify/8b49df12d487574dd32bba93ac3f4e91)
+- Claude Academy — [Earlier certificate verification](https://academy.claude.com/verify/241de4e1e52b96a114b48d2b149d63c0)
 - Short-Term Internship on Artificial Intelligence — APSCHE & AIMER Society
 - Data Science Foundations — Great Learning Academy
 
