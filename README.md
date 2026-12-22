@@ -5,7 +5,7 @@
   <br />
   <img src="https://raw.githubusercontent.com/kallaguntabalaji12/kallaguntabalaji12/main/assets/profile-banner.svg" width="100%" alt="Professional dark banner: Kallagunta Balaji, Software Engineering and Applied AI/ML" />
   <h1>Kallagunta Balaji</h1>
-  <p><strong>Software Engineer | Python · Core Java · Applied AI/ML</strong></p>
+  <p><strong>Software Engineer | Java · Python · Applied AI/ML</strong></p>
   <p>Advanced Computing student at C-DAC ACTS, Pune · Open to entry-level software engineering and data science opportunities</p>
   <p>
     <a href="https://www.linkedin.com/in/balajikallagunta4425/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" /></a>
@@ -21,20 +21,20 @@
 
 Computer Science graduate pursuing a **Post Graduate Diploma in Advanced Computing at C-DAC ACTS, Pune**. I build practical projects in software development, natural language processing, computer vision, and data analytics. I’m focused on clear documentation, reproducible results, and communicating what a project demonstrates honestly.
 
-- 🎓 **B.Tech in Computer Science** — St. Ann’s College of Engineering · CGPA **7.49/10**
+- 🎓 **B.Tech in Computer Science** — St. Ann’s College of Engineering and Technology · CGPA **7.49/10**
 - 📚 **PG Diploma in Advanced Computing** — C-DAC ACTS, Pune · Aug 2026–Feb 2027
-- 🎯 Seeking entry-level **Software Engineering** and **Software Developer** opportunities
+- 🎯 Seeking entry-level **Software Engineering** opportunities
 - 📍 Andhra Pradesh, India · Open to relocation
 
 ## Technical Skills
 
 | Area | Skills |
 | --- | --- |
-| Programming | Python · Core Java · SQL |
+| Programming | Java · Python · MySQL |
 | Machine learning | PyTorch · Hugging Face Transformers · RoBERTa · BiLSTM · YOLOv8 |
 | AI domains | Natural Language Processing · Deep Learning · Computer Vision |
-| Applications & analytics | Streamlit · HTML · CSS · Bootstrap · Power Query · DAX |
-| Tools & databases | Git · Google Colab · VS Code · MS Excel · SQL*Plus |
+| Applications & analytics | HTML · CSS · Bootstrap · Power Query · DAX |
+| Tools & databases | Git · Google Colab · VS Code · MS Excel · GitHub |
 
 ## Selected Projects
 
