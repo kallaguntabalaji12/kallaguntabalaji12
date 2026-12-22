@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/kallaguntabalaji12/kallaguntabalaji12/main/assets/profile-photo.png" width="180" height="180" style="border-radius:50%;object-fit:cover" alt="Kallagunta Balaji profile photo" />
+  <img src="https://raw.githubusercontent.com/kallaguntabalaji12/kallaguntabalaji12/main/assets/profile-avatar.svg" width="180" alt="Kallagunta Balaji profile photo" />
 </div>
 
 <div align="center">
