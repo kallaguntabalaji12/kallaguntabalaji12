@@ -53,8 +53,8 @@ Marketplace project for connecting clients and freelancers through job posts, bi
 
 **JavaScript · React**
 
-### Real-Time Object Detection and Tracking
-Webcam-based detection and multi-object tracking project using YOLOv8 and OpenCV. This project is described in my resume; a public repository link is not currently available.
+### [Real-Time Object Detection and Tracking](https://www.linkedin.com/feed/update/urn:li:activity:7223492860182978560/)
+Webcam-based detection and multi-object tracking project using YOLOv8 and OpenCV. See the LinkedIn post for project details; a public repository link is not currently available.
 
 **Python · YOLOv8 · OpenCV**
 
