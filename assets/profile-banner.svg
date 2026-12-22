@@ -17,8 +17,12 @@
   </defs>
   <rect width="1600" height="440" rx="24" fill="url(#bg)"/>
   <rect width="1600" height="440" rx="24" fill="url(#grid)"/>
-  <circle cx="1540" cy="28" r="270" fill="#10b981" opacity="0.08"/>
-  <circle cx="990" cy="450" r="230" fill="#34d399" opacity="0.06"/>
+  <circle cx="1540" cy="28" r="270" fill="#10b981" opacity="0.08">
+    <animate attributeName="opacity" values="0.04;0.12;0.04" dur="7s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="990" cy="450" r="230" fill="#34d399" opacity="0.06">
+    <animate attributeName="opacity" values="0.03;0.09;0.03" dur="6s" repeatCount="indefinite"/>
+  </circle>
   <rect x="82" y="72" width="6" height="296" rx="3" fill="url(#accent)"/>
   <text x="122" y="119" fill="#6ee7b7" font-size="20" font-family="Segoe UI, Arial, sans-serif" letter-spacing="3">SOFTWARE ENGINEERING  /  JAVA FULL-STACK</text>
   <text x="118" y="207" fill="#f0fdf4" font-size="62" font-family="Segoe UI, Arial, sans-serif" font-weight="700">Kallagunta Balaji</text>
@@ -36,8 +40,12 @@
     <text x="34" y="151" fill="#f0fdf4" font-size="25" font-weight="700">Preparation and</text>
     <text x="34" y="190" fill="#f0fdf4" font-size="25" font-weight="700">Assistance Platform</text>
     <rect x="34" y="224" width="132" height="36" rx="18" fill="#14532d"/>
-    <circle cx="53" cy="242" r="5" fill="#6ee7b7"/>
+    <circle cx="53" cy="242" r="5" fill="#6ee7b7">
+      <animate attributeName="opacity" values="1;0.3;1" dur="2s" repeatCount="indefinite"/>
+    </circle>
     <text x="67" y="248" fill="#d1fae5" font-size="14" font-weight="700" letter-spacing="1">IN PROGRESS</text>
-    <rect x="34" y="278" width="372" height="2" rx="1" fill="url(#accent)"/>
+    <rect x="34" y="278" width="372" height="2" rx="1" fill="url(#accent)">
+      <animate attributeName="width" values="18;372;18" dur="5s" repeatCount="indefinite"/>
+    </rect>
   </g>
 </svg>
