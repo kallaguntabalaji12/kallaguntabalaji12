@@ -39,7 +39,9 @@ Computer Science graduate pursuing a **Post Graduate Diploma in Advanced Computi
 ## Selected Projects
 
 ### Smart Placement Preparation and Assistance Platform *(In progress)*
-Ongoing Java project focused on placement preparation and assistance. Repository link, feature details, and implementation stack will be added when available.
+A full-stack platform for placement preparation and assistance, currently under development.
+
+**Frontend:** React.js · **Backend:** Java · Spring · Spring Boot · **Database:** MySQL
 
 ### [Context-Aware Sentiment Analysis — RoBERTa + BiLSTM](https://github.com/kallaguntabalaji12/Context-Aware-Sentiment-Analysis-Using-RoBERTa-and-BiLSTM)
 NLP project describing a hybrid RoBERTa + BiLSTM approach, with single-text and batch sentiment prediction features. The repository README describes evaluation using accuracy, precision, recall, and F1-score, but does not publish numeric results; I’ll add scores after validating them against a documented test set.
