@@ -6,7 +6,7 @@
   <img src="https://raw.githubusercontent.com/kallaguntabalaji12/kallaguntabalaji12/main/assets/profile-banner.svg" width="100%" alt="Professional green banner: Kallagunta Balaji, Java and software engineering" />
   <h1>Kallagunta Balaji</h1>
   <p><strong>Software Engineer | Java · Spring · Spring Boot</strong></p>
-  <p>Advanced Computing student at C-DAC ACTS, Pune · Open to entry-level software engineering and data science opportunities</p>
+  <p>Advanced Computing student at C-DAC ACTS, Pune · Open to entry-level software engineering roles focused on Java and backend development</p>
   <p>
     <a href="https://www.linkedin.com/in/balajikallagunta4425/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" /></a>
     <a href="mailto:kallaguntabalaji143@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
@@ -37,6 +37,9 @@ Computer Science graduate pursuing a **Post Graduate Diploma in Advanced Computi
 | Tools & databases | Git · Google Colab · VS Code · MS Excel · GitHub |
 
 ## Selected Projects
+
+### Smart Placement Preparation and Assistance Platform *(In progress)*
+Ongoing Java project focused on placement preparation and assistance. Repository link, feature details, and implementation stack will be added when available.
 
 ### [Context-Aware Sentiment Analysis — RoBERTa + BiLSTM](https://github.com/kallaguntabalaji12/Context-Aware-Sentiment-Analysis-Using-RoBERTa-and-BiLSTM)
 NLP project describing a hybrid RoBERTa + BiLSTM approach, with single-text and batch sentiment prediction features. The repository README describes evaluation using accuracy, precision, recall, and F1-score, but does not publish numeric results; I’ll add scores after validating them against a documented test set.
