@@ -9,7 +9,8 @@
   <p>PG Diploma in Advanced Computing, C-DAC ACTS, Pune · Open to entry-level software engineering roles</p>
   <p>
     <a href="https://www.linkedin.com/in/balajikallagunta4425/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" /></a>
-    <a href="mailto:kallaguntabalaji143@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+    <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=kallaguntabalaji143%40gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Compose an email in Gmail" /></a>
+    <a href="https://kallaguntabalaji12.github.io/Portfolio/"><img src="https://img.shields.io/badge/Portfolio-Visit-6C63FF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit portfolio" /></a>
     <a href="https://github.com/kallaguntabalaji12?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Projects-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub projects" /></a>
   </p>
 </div>
@@ -81,5 +82,6 @@ Webcam-based object detection and multi-object tracking project using YOLOv8 and
 ## Connect
 
 - [LinkedIn](https://www.linkedin.com/in/balajikallagunta4425/)
-- [Email](mailto:kallaguntabalaji143@gmail.com)
+- [Email](https://mail.google.com/mail/?view=cm&fs=1&to=kallaguntabalaji143%40gmail.com)
+- [Portfolio](https://kallaguntabalaji12.github.io/Portfolio/)
 - [GitHub repositories](https://github.com/kallaguntabalaji12?tab=repositories)
