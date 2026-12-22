@@ -3,9 +3,9 @@
     <img src="https://images.weserv.nl/?url=avatars.githubusercontent.com%2Fu%2F175921104%3Fv%3D4&fit=cover&mask=circle&w=180&h=180" width="150" height="150" alt="Kallagunta Balaji's GitHub profile photo in a circular crop" />
   </a>
   <br />
-  <img src="https://raw.githubusercontent.com/kallaguntabalaji12/kallaguntabalaji12/main/assets/profile-banner.svg" width="100%" alt="Professional dark banner: Kallagunta Balaji, Software Engineering and Applied AI/ML" />
+  <img src="https://raw.githubusercontent.com/kallaguntabalaji12/kallaguntabalaji12/main/assets/profile-banner.svg" width="100%" alt="Professional green banner: Kallagunta Balaji, Java and software engineering" />
   <h1>Kallagunta Balaji</h1>
-  <p><strong>Software Engineer | Java · Python · Applied AI/ML</strong></p>
+  <p><strong>Software Engineer | Java · Spring · Spring Boot</strong></p>
   <p>Advanced Computing student at C-DAC ACTS, Pune · Open to entry-level software engineering and data science opportunities</p>
   <p>
     <a href="https://www.linkedin.com/in/balajikallagunta4425/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" /></a>
@@ -19,7 +19,7 @@
 
 ## About
 
-Computer Science graduate pursuing a **Post Graduate Diploma in Advanced Computing at C-DAC ACTS, Pune**. I build practical projects in software development, natural language processing, computer vision, and data analytics. I’m focused on clear documentation, reproducible results, and communicating what a project demonstrates honestly.
+Computer Science graduate pursuing a **Post Graduate Diploma in Advanced Computing at C-DAC ACTS, Pune**. I build practical projects in software engineering, Java application development, Spring-based services, and data analytics. I’m focused on clean design, clear documentation, reproducible results, and communicating what a project demonstrates honestly.
 
 - 🎓 **B.Tech in Computer Science** — St. Ann’s College of Engineering and Technology · CGPA **7.49/10**
 - 📚 **PG Diploma in Advanced Computing** — C-DAC ACTS, Pune · Aug 2026–Feb 2027
@@ -31,8 +31,8 @@ Computer Science graduate pursuing a **Post Graduate Diploma in Advanced Computi
 | Area | Skills |
 | --- | --- |
 | Programming | Java · Python · MySQL |
-| Machine learning | PyTorch · Hugging Face Transformers · RoBERTa · BiLSTM · YOLOv8 |
-| AI domains | Natural Language Processing · Deep Learning · Computer Vision |
+| Java ecosystem | Spring · Spring Boot · REST APIs |
+| Engineering domains | Software Engineering · Backend Development · Data Analytics |
 | Applications & analytics | HTML · CSS · Bootstrap · Power Query · DAX |
 | Tools & databases | Git · Google Colab · VS Code · MS Excel · GitHub |
 
@@ -67,7 +67,7 @@ Webcam-based detection and multi-object tracking project using YOLOv8 and OpenCV
 ## Current Focus
 
 - Strengthening software engineering fundamentals, algorithms, and databases
-- Developing well-documented Python and Java projects
+- Developing well-documented Java, Spring, and Spring Boot projects
 - Publishing reproducible project demos, screenshots, and measured results
 
 ## Connect
