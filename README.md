@@ -103,7 +103,7 @@ PG Diploma student in **Advanced Computing at C-DAC ACTS, Pune**, with a strong 
 | Qualification | Institution | Duration | Details |
 | --- | --- | --- | --- |
 | PG Diploma — Advanced Computing | C-DAC ACTS, Pune | Aug 2026–Feb 2027 | Software engineering and computing specialization |
-| B.Tech — Computer Science | St. Ann's College of Engineering and Technology | — | CGPA: 7.49/10 |
+| B.Tech — Computer Science | St. Ann's College of Engineering and Technology | Sep 2022–May 2026 | CGPA: 7.49/10 |
 
 ## 🏅 Certifications
 
