@@ -15,6 +15,17 @@
   </p>
 </div>
 
+<p align="center">
+  <a href="#profile">About</a> ·
+  <a href="#technical-skills">Skills</a> ·
+  <a href="#featured-project">Featured Project</a> ·
+  <a href="#other-projects">Other Projects</a> ·
+  <a href="#education">Education</a> ·
+  <a href="#certifications">Certifications</a> ·
+  <a href="#current-focus">Current Focus</a> ·
+  <a href="#connect">Connect</a>
+</p>
+
 ---
 
 ## Profile
