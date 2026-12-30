@@ -7,7 +7,7 @@
 
   # Hi, I'm Kallagunta Balaji 👋
 
-  **Aspiring Software Engineer · Java Full-Stack Developer**
+  **Software Engineer · Java Full-Stack Developer · AI/ML Enthusiast**
 
   <a href="#-about">About</a> • <a href="#-tech-stack">Tech Stack</a> • <a href="#-featured-work">Featured Work</a> • <a href="#-education">Education</a> • <a href="#-connect">Connect</a>
 
@@ -21,7 +21,7 @@
 
 PG Diploma student in **Advanced Computing at C-DAC ACTS, Pune**, with a strong foundation in Java, Spring Boot, React.js, databases, and software engineering fundamentals. I enjoy turning ideas into practical, maintainable applications and documenting my learning through working projects.
 
-- 📍 Andhra Pradesh, India
+- 📍 Pune, Maharashtra, India
 - 💼 Open to entry-level software engineering roles
 - 🔄 Open to relocation
 - 🎯 Currently building a placement assistance platform
@@ -86,9 +86,9 @@ PG Diploma student in **Advanced Computing at C-DAC ACTS, Pune**, with a strong 
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://www.linkedin.com/feed/update/urn:li:activity:7223492860182978560/">Real-Time Object Detection</a></h3>
-      <p>Webcam-based object detection and multi-object tracking.</p>
-      <p><b>Built with:</b> Python · YOLOv8 · OpenCV</p>
+      <h3><a href="https://github.com/kallaguntabalaji12/Hey_Ram-The-_Local_Voice_AI">Hey Ram – Local Voice AI</a></h3>
+      <p>An always-listening, multilingual desktop assistant for wake-word detection, voice control, and Indian-language conversations.</p>
+      <p><b>Built with:</b> Python · Gemini API · Vosk · Edge TTS</p>
     </td>
     <td width="50%" valign="top">
       <h3>More Projects</h3>
