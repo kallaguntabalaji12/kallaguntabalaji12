@@ -17,6 +17,13 @@
   [![Projects](https://img.shields.io/badge/GitHub-Projects-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/kallaguntabalaji12?tab=repositories)
 </div>
 
+## Profile Snapshot
+
+- **Focus:** Java full-stack development, AI/ML, and NLP
+- **Location:** Pune, Maharashtra, India
+- **Current training:** PGCP-AC at C-DAC Pune
+- **Portfolio:** [kallaguntabalaji12.github.io/Portfolio](https://kallaguntabalaji12.github.io/Portfolio/)
+
 ## 👤 About
 
 PG Diploma student in **Advanced Computing at C-DAC ACTS, Pune**, with a strong foundation in Java, Spring Boot, React.js, databases, and software engineering fundamentals. I enjoy turning ideas into practical, maintainable applications and documenting my learning through working projects.
